@@ -29,18 +29,18 @@
 </style>
 </head>
 <body>
-  <h1>Latent Australian GDP growth, 2026 Q2</h1>
+  <h1>Latent Australian GDP growth, 2026 Q3</h1>
   <div class="card">
-    <p class="headline" style="color: #1b9e77;">+0.48%</p>
-    <p class="ci">90% credible interval: [+0.31, +0.63] (quarter-on-quarter growth)</p>
-    <p class="meta">Headline (mean of E, I, P): +0.42%. Latent-path variance is 87% of headline variance over 1980 Q1&ndash;present (posterior median; 90% interval 81%&ndash;94%).</p>
+    <p class="headline" style="color: #1b9e77;">+0.35%</p>
+    <p class="ci">90% credible interval: [+0.18, +0.56] (quarter-on-quarter growth)</p>
+    <p class="meta">Headline (mean of E, I, P): +0.34%. Latent-path variance is 88% of headline variance over 1980 Q1&ndash;present (posterior median; 90% interval 81%&ndash;94%).</p>
   </div>
 
-  <h2>Observed measures for 2026 Q2</h2>
+  <h2>Observed measures for 2026 Q3</h2>
   <table>
-    <tr><td>GDP(E) expenditure-based</td><td><strong>+0.26%</strong></td></tr>
-    <tr><td>GDP(I) income-based</td>     <td><strong>+0.52%</strong></td></tr>
-    <tr><td>GDP(P) production-based</td> <td><strong>+0.47%</strong></td></tr>
+    <tr><td>GDP(E) expenditure-based</td><td><strong>+0.48%</strong></td></tr>
+    <tr><td>GDP(I) income-based</td>     <td><strong>+0.26%</strong></td></tr>
+    <tr><td>GDP(P) production-based</td> <td><strong>+0.27%</strong></td></tr>
   </table>
 
   <h2>Recent quarters (post-2022)</h2>
@@ -82,15 +82,15 @@
       partly persists from one quarter to the next. How volatile it is can
       change over time. The typical size of a quarterly shock to true growth
       is estimated at about 0.8 percentage points in the 1980s,
-      0.3 in the 2010s and 3.4 in 2020 Q2. Because the
+      0.3 in the 2010s and 3.6 in 2020 Q2. Because the
       three measures agreed on the size of the 2020 Q2 fall, the model
       treats COVID as a genuine collapse in activity rather than a
       measurement problem.</li>
     <li><strong>Measurement errors change in size over time.</strong> Each
       measure&apos;s errors can be larger in some periods than in others.</li>
     <li><strong>Errors partly unwind.</strong> In the quarter after an error,
-      about 43% of it is reversed for the spending measure, 35% for
-      income and 18% for production.</li>
+      about 42% of it is reversed for the spending measure, 35% for
+      income and 21% for production.</li>
     <li><strong>Only some errors are linked.</strong> The spending and
       income measures share some of the same balancing adjustments, so their
       errors may move together. The production measure is built from
@@ -101,8 +101,8 @@
   <p>The model is estimated on data from 1980 Q1 onward, following the
   RBA paper, because measurement errors before then may not reflect how the
   ABS measures behave today. Over that period the estimated true-growth
-  path has 87% of the variance of headline growth, so roughly
-  13% of the variance of quarterly headline growth is measurement
+  path has 88% of the variance of headline growth, so roughly
+  12% of the variance of quarterly headline growth is measurement
   noise. Estimation is Bayesian, so every figure comes with an
   interval that shows its uncertainty.</p>
 
@@ -113,11 +113,11 @@
   <p>The model was chosen by comparing a range of alternatives on how well
   each forecast the next quarter&apos;s published figures. The comparison,
   its caveats and the code are on
-  <a href="https://github.com/DavidAStephan/LatentGDP/blob/1a85574024b015cbc129274e2d5040be7fb23b28/NOTES.md">GitHub</a>.</p>
+  <a href="https://github.com/DavidAStephan/LatentGDP/blob/0d6c362b3fd7cd285d5cce42e3d89f5a3e0e2e9c/NOTES.md">GitHub</a>.</p>
 
   <footer>
-    Last updated 2026-10-19 00:31:14 UTC. CmdStan 2.39.0. 2 divergences out of 8000 post-warmup draws (4 chains &times; 2000). Min E-BFMI 0.846; max R-hat (hyperparameters) 1.003; min bulk / tail ESS 1285 / 915.
-    Sample 1980 Q1 to 2026 Q2 (T = 186 quarters). Source: <a href="https://github.com/DavidAStephan/LatentGDP">github.com/DavidAStephan/LatentGDP</a>.
+    Last updated 2026-12-02 00:59:10 UTC. CmdStan 2.39.0. 1 divergence out of 8000 post-warmup draws (4 chains &times; 2000). Min E-BFMI 0.869; max R-hat (hyperparameters) 1.003; min bulk / tail ESS 1886 / 1729.
+    Sample 1980 Q1 to 2026 Q3 (T = 187 quarters). Source: <a href="https://github.com/DavidAStephan/LatentGDP">github.com/DavidAStephan/LatentGDP</a>.
   </footer>
 </body>
 </html>

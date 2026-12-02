@@ -1,18 +1,18 @@
 {
-  "quarter": "2026 Q2",
-  "date": "2026-06-01",
-  "mu_median": 0.48,
-  "mu_q05": 0.31,
-  "mu_q95": 0.63,
-  "headline_mean": 0.42,
+  "quarter": "2026 Q3",
+  "date": "2026-09-01",
+  "mu_median": 0.35,
+  "mu_q05": 0.18,
+  "mu_q95": 0.56,
+  "headline_mean": 0.34,
   "observed": {
-    "g_E": 0.26,
-    "g_I": 0.52,
-    "g_P": 0.47
+    "g_E": 0.48,
+    "g_I": 0.26,
+    "g_P": 0.27
   },
-  "variance_ratio_vs_headline": 0.872,
-  "variance_ratio_vs_headline_q05": 0.8106,
-  "variance_ratio_vs_headline_q95": 0.9361,
+  "variance_ratio_vs_headline": 0.876,
+  "variance_ratio_vs_headline_q05": 0.814,
+  "variance_ratio_vs_headline_q95": 0.9401,
   "units": "quarter-on-quarter growth, % (100 x dlog of chain volume measures)",
   "model": "latent growth with time-varying volatility; measurement errors with time-varying size, partial reversal next quarter, and correlation between the spending and income measures only",
   "data_source": "ABS 5206.0 Table 24, seasonally adjusted, chain volume measures"
